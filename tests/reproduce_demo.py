@@ -1,6 +1,6 @@
 """Check the tool against the demo's three units (tests/demo.json): graphs, mined groups, merged units, RTL.
 
-    python tests/reproduce_demo.py        (from the repo root)
+    python -m tests.reproduce_demo        (from the repo root)
 """
 import json
 import re

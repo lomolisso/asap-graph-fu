@@ -42,4 +42,4 @@ Every public function in the input file is one kernel (see `examples/activations
 - A constant with the same value in every kernel is hard-wired; the others are configuration ports.
 - An occurrence of a mined subgraph is shared as a whole, only with another occurrence of the same subgraph.
 - `third_party/` pins GraMi, Allo and XLS; `patches/` holds the changes they need (applied by the Dockerfile).
-- `python tests/reproduce_demo.py` (same `docker run`) checks the three reference units in `tests/demo.json`.
+- `python -m tests.reproduce_demo` (same `docker run`) checks the three reference units in `tests/demo.json`.

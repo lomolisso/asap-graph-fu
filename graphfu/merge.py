@@ -106,8 +106,10 @@ def merge_pair(A, B, ops):
                           "consts": {to[b]: v for b, v in c["consts"].items()}, "out": to[c["out"]]}
         return {"blocks": blocks, "configs": configs}
 
-    # Among the maximum-weight cliques, keep the one that gives the smallest unit.
-    cliques = list(nx.find_cliques(cg)) or [[]]
+    # Among the maximum-weight cliques, keep the one that gives the smallest unit. Sorting them makes ties
+    # between equal units break the same way on every run.
+    cliques = [sorted(c, key=str) for c in nx.find_cliques(cg)] or [[]]
+    cliques.sort(key=str, reverse=True)
     total = lambda c: round(sum(weight[n] for n in c), 6)
     best = max(map(total, cliques))
     return min((rebuild(c) for c in cliques if total(c) == best), key=lambda u: area(u, ops))
