@@ -1,0 +1,109 @@
+# bf16 operators: area (um^2, ASAP7), declared delay (ps), pipeline stages, Verilog module in rtl/ops_bf16.v.
+
+[add]
+module = "dw_bf16_add"
+area = 53.20242
+delay = 800
+stages = 1
+commutative = true
+
+[subtract]
+module = "dw_bf16_subtract"
+area = 53.77104
+delay = 800
+stages = 1
+
+[multiply]
+module = "dw_bf16_multiply"
+area = 41.17392
+delay = 800
+stages = 1
+commutative = true
+
+[divide]
+module = "dw_bf16_divide"
+area = 108.37314
+delay = 800
+stages = 1
+
+[exponential]
+module = "dw_bf16_exponential"
+area = 132.76548
+delay = 800
+stages = 2
+
+[log]
+module = "dw_bf16_log"
+area = 58.74282
+delay = 800
+stages = 2
+
+[maximum]
+module = "maximum_bf16"
+area = 11.5182
+delay = 262.22
+stages = 1
+commutative = true
+
+[minimum]
+module = "minimum_bf16"
+area = 11.5182
+delay = 253.43
+stages = 1
+commutative = true
+
+[select]
+module = "select_bf16"
+area = 2.20158
+delay = 59.24
+stages = 1
+
+[abs]
+module = "abs_bf16"
+area = 0.88938
+delay = 76.12
+stages = 1
+
+[negate]
+module = "negate_bf16"
+area = 0.88938
+delay = 76.12
+stages = 1
+
+[clamp]
+module = "clamp_bf16"
+area = 22.11786
+delay = 445.12
+stages = 1
+
+["compare.LT"]
+module = "compare_lt_bf16"
+area = 8.12106
+delay = 182.85
+stages = 1
+
+["compare.LE"]
+module = "compare_le_bf16"
+area = 9.0396
+delay = 209.27
+stages = 1
+
+["compare.EQ"]
+module = "compare_eq_bf16"
+area = 15.44022
+delay = 218.24
+stages = 1
+
+["compare.NE"]
+module = "compare_ne_bf16"
+area = 15.4548
+delay = 217.26
+stages = 1
+
+# A constant that differs between kernels is a 16-bit configuration register.
+[const]
+area = 5.36544
+
+# Multiplexer area by number of inputs.
+[mux]
+area = { 2 = 2.20158, 3 = 3.07638, 4 = 4.05324, 5 = 5.3217, 6 = 5.96322, 7 = 7.15878, 8 = 7.75656 }

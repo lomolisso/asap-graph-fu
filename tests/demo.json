@@ -1,0 +1,1408 @@
+{
+ "graphs": {
+  "elu": {
+   "inputs": [
+    "x"
+   ],
+   "nodes": [
+    {
+     "op": "const",
+     "value": 0.0
+    },
+    {
+     "op": "compare.LT",
+     "args": [
+      0,
+      "x"
+     ]
+    },
+    {
+     "op": "exponential",
+     "args": [
+      "x"
+     ]
+    },
+    {
+     "op": "const",
+     "value": 1.0
+    },
+    {
+     "op": "subtract",
+     "args": [
+      2,
+      3
+     ]
+    },
+    {
+     "op": "select",
+     "args": [
+      1,
+      "x",
+      4
+     ]
+    }
+   ],
+   "out": 5
+  },
+  "hard_swish": {
+   "inputs": [
+    "x"
+   ],
+   "nodes": [
+    {
+     "op": "const",
+     "value": 3.0
+    },
+    {
+     "op": "add",
+     "args": [
+      "x",
+      0
+     ]
+    },
+    {
+     "op": "const",
+     "value": 0.0
+    },
+    {
+     "op": "maximum",
+     "args": [
+      1,
+      2
+     ]
+    },
+    {
+     "op": "const",
+     "value": 6.0
+    },
+    {
+     "op": "minimum",
+     "args": [
+      3,
+      4
+     ]
+    },
+    {
+     "op": "const",
+     "value": 0.1669921875
+    },
+    {
+     "op": "multiply",
+     "args": [
+      5,
+      6
+     ]
+    },
+    {
+     "op": "multiply",
+     "args": [
+      7,
+      "x"
+     ]
+    }
+   ],
+   "out": 8
+  },
+  "gelu": {
+   "inputs": [
+    "x"
+   ],
+   "nodes": [
+    {
+     "op": "const",
+     "value": 0.044677734375
+    },
+    {
+     "op": "multiply",
+     "args": [
+      "x",
+      0
+     ]
+    },
+    {
+     "op": "multiply",
+     "args": [
+      1,
+      "x"
+     ]
+    },
+    {
+     "op": "multiply",
+     "args": [
+      2,
+      "x"
+     ]
+    },
+    {
+     "op": "add",
+     "args": [
+      3,
+      "x"
+     ]
+    },
+    {
+     "op": "const",
+     "value": -1.59375
+    },
+    {
+     "op": "multiply",
+     "args": [
+      4,
+      5
+     ]
+    },
+    {
+     "op": "exponential",
+     "args": [
+      6
+     ]
+    },
+    {
+     "op": "const",
+     "value": 1.0
+    },
+    {
+     "op": "add",
+     "args": [
+      7,
+      8
+     ]
+    },
+    {
+     "op": "divide",
+     "args": [
+      "x",
+      9
+     ]
+    }
+   ],
+   "out": 10
+  },
+  "celu": {
+   "inputs": [
+    "x"
+   ],
+   "nodes": [
+    {
+     "op": "const",
+     "value": 0.0
+    },
+    {
+     "op": "compare.LT",
+     "args": [
+      0,
+      "x"
+     ]
+    },
+    {
+     "op": "const",
+     "value": 0.5
+    },
+    {
+     "op": "multiply",
+     "args": [
+      "x",
+      2
+     ]
+    },
+    {
+     "op": "exponential",
+     "args": [
+      3
+     ]
+    },
+    {
+     "op": "const",
+     "value": 1.0
+    },
+    {
+     "op": "subtract",
+     "args": [
+      4,
+      5
+     ]
+    },
+    {
+     "op": "const",
+     "value": 2.0
+    },
+    {
+     "op": "multiply",
+     "args": [
+      6,
+      7
+     ]
+    },
+    {
+     "op": "select",
+     "args": [
+      1,
+      "x",
+      8
+     ]
+    }
+   ],
+   "out": 9
+  },
+  "gated_silu": {
+   "inputs": [
+    "y",
+    "z"
+   ],
+   "nodes": [
+    {
+     "op": "negate",
+     "args": [
+      "z"
+     ]
+    },
+    {
+     "op": "exponential",
+     "args": [
+      0
+     ]
+    },
+    {
+     "op": "const",
+     "value": 1.0
+    },
+    {
+     "op": "add",
+     "args": [
+      1,
+      2
+     ]
+    },
+    {
+     "op": "divide",
+     "args": [
+      "z",
+      3
+     ]
+    },
+    {
+     "op": "multiply",
+     "args": [
+      4,
+      "y"
+     ]
+    }
+   ],
+   "out": 5
+  },
+  "selu": {
+   "inputs": [
+    "x"
+   ],
+   "nodes": [
+    {
+     "op": "const",
+     "value": 0.0
+    },
+    {
+     "op": "compare.LT",
+     "args": [
+      0,
+      "x"
+     ]
+    },
+    {
+     "op": "exponential",
+     "args": [
+      "x"
+     ]
+    },
+    {
+     "op": "const",
+     "value": 1.0
+    },
+    {
+     "op": "subtract",
+     "args": [
+      2,
+      3
+     ]
+    },
+    {
+     "op": "const",
+     "value": 1.671875
+    },
+    {
+     "op": "multiply",
+     "args": [
+      4,
+      5
+     ]
+    },
+    {
+     "op": "select",
+     "args": [
+      1,
+      "x",
+      6
+     ]
+    },
+    {
+     "op": "const",
+     "value": 1.046875
+    },
+    {
+     "op": "multiply",
+     "args": [
+      7,
+      8
+     ]
+    }
+   ],
+   "out": 9
+  },
+  "sigmoid": {
+   "inputs": [
+    "x"
+   ],
+   "nodes": [
+    {
+     "op": "const",
+     "value": 1.0
+    },
+    {
+     "op": "negate",
+     "args": [
+      "x"
+     ]
+    },
+    {
+     "op": "exponential",
+     "args": [
+      1
+     ]
+    },
+    {
+     "op": "const",
+     "value": 1.0
+    },
+    {
+     "op": "add",
+     "args": [
+      2,
+      3
+     ]
+    },
+    {
+     "op": "divide",
+     "args": [
+      0,
+      4
+     ]
+    }
+   ],
+   "out": 5
+  },
+  "silu": {
+   "inputs": [
+    "x"
+   ],
+   "nodes": [
+    {
+     "op": "negate",
+     "args": [
+      "x"
+     ]
+    },
+    {
+     "op": "exponential",
+     "args": [
+      0
+     ]
+    },
+    {
+     "op": "const",
+     "value": 1.0
+    },
+    {
+     "op": "add",
+     "args": [
+      1,
+      2
+     ]
+    },
+    {
+     "op": "divide",
+     "args": [
+      "x",
+      3
+     ]
+    }
+   ],
+   "out": 4
+  },
+  "hard_sigmoid": {
+   "inputs": [
+    "x"
+   ],
+   "nodes": [
+    {
+     "op": "const",
+     "value": 3.0
+    },
+    {
+     "op": "add",
+     "args": [
+      "x",
+      0
+     ]
+    },
+    {
+     "op": "const",
+     "value": 0.0
+    },
+    {
+     "op": "maximum",
+     "args": [
+      1,
+      2
+     ]
+    },
+    {
+     "op": "const",
+     "value": 6.0
+    },
+    {
+     "op": "minimum",
+     "args": [
+      3,
+      4
+     ]
+    },
+    {
+     "op": "const",
+     "value": 0.1669921875
+    },
+    {
+     "op": "multiply",
+     "args": [
+      5,
+      6
+     ]
+    }
+   ],
+   "out": 7
+  },
+  "relu6": {
+   "inputs": [
+    "x"
+   ],
+   "nodes": [
+    {
+     "op": "const",
+     "value": 0.0
+    },
+    {
+     "op": "maximum",
+     "args": [
+      "x",
+      0
+     ]
+    },
+    {
+     "op": "const",
+     "value": 6.0
+    },
+    {
+     "op": "minimum",
+     "args": [
+      1,
+      2
+     ]
+    }
+   ],
+   "out": 3
+  }
+ },
+ "patterns": [
+  {
+   "code": "add,divide,exponential;0>1:0p1,2>0:0*",
+   "score": 16384,
+   "mni": 4
+  },
+  {
+   "code": "add,divide;0>1:0p1",
+   "score": 16384,
+   "mni": 4
+  },
+  {
+   "code": "add,exponential;1>0:0*",
+   "score": 16384,
+   "mni": 4
+  },
+  {
+   "code": "add,divide,exponential,negate;0>1:0p1,2>0:0*,3>2:0p0",
+   "score": 12288,
+   "mni": 3
+  },
+  {
+   "code": "add,exponential,negate;1>0:0*,2>1:0p0",
+   "score": 12288,
+   "mni": 3
+  },
+  {
+   "code": "exponential,subtract;0>1:0p0",
+   "score": 12288,
+   "mni": 3
+  },
+  {
+   "code": "exponential,negate;1>0:0p0",
+   "score": 12288,
+   "mni": 3
+  },
+  {
+   "code": "compare.LT,select;0>1:0p0",
+   "score": 12288,
+   "mni": 3
+  },
+  {
+   "code": "maximum,minimum;0>1:0*",
+   "score": 12288,
+   "mni": 3
+  },
+  {
+   "code": "compare.LT,exponential,multiply,select,subtract;0>3:0p0,1>4:0p0,2>3:0p2,4>2:0*",
+   "score": 8192,
+   "mni": 2
+  },
+  {
+   "code": "compare.LT,multiply,select,subtract;0>2:0p0,1>2:0p2,3>1:0*",
+   "score": 8192,
+   "mni": 2
+  },
+  {
+   "code": "exponential,multiply,select,subtract;0>3:0p0,1>2:0p2,3>1:0*",
+   "score": 8192,
+   "mni": 2
+  },
+  {
+   "code": "add,maximum,minimum,multiply;0>1:0*,1>2:0*,2>3:0*",
+   "score": 8192,
+   "mni": 2
+  },
+  {
+   "code": "multiply,select,subtract;0>1:0p2,2>0:0*",
+   "score": 8192,
+   "mni": 2
+  },
+  {
+   "code": "exponential,multiply,subtract;0>2:0p0,2>1:0*",
+   "score": 8192,
+   "mni": 2
+  },
+  {
+   "code": "maximum,minimum,multiply;0>1:0*,1>2:0*",
+   "score": 8192,
+   "mni": 2
+  },
+  {
+   "code": "add,maximum,minimum;0>1:0*,1>2:0*",
+   "score": 8192,
+   "mni": 2
+  },
+  {
+   "code": "compare.LT,multiply,select;0>2:0p0,1>2:0p2",
+   "score": 8192,
+   "mni": 2
+  },
+  {
+   "code": "multiply,select;0>1:0p2",
+   "score": 8192,
+   "mni": 2
+  },
+  {
+   "code": "multiply,multiply;0>1:0*",
+   "score": 8192,
+   "mni": 3
+  },
+  {
+   "code": "minimum,multiply;0>1:0*",
+   "score": 8192,
+   "mni": 2
+  },
+  {
+   "code": "multiply,subtract;1>0:0*",
+   "score": 8192,
+   "mni": 2
+  },
+  {
+   "code": "add,maximum;0>1:0*",
+   "score": 8192,
+   "mni": 2
+  },
+  {
+   "code": "exponential,multiply;1>0:0p0",
+   "score": 8192,
+   "mni": 2
+  }
+ ],
+ "groups": {
+  "gelu": [
+   {
+    "pattern": "add,divide,exponential;0>1:0p1,2>0:0*",
+    "nodes": [
+     9,
+     10,
+     7
+    ]
+   },
+   {
+    "pattern": "multiply,multiply;0>1:0*",
+    "nodes": [
+     2,
+     3
+    ]
+   }
+  ],
+  "gated_silu": [
+   {
+    "pattern": "add,divide,exponential;0>1:0p1,2>0:0*",
+    "nodes": [
+     3,
+     4,
+     1
+    ]
+   }
+  ],
+  "sigmoid": [
+   {
+    "pattern": "add,divide,exponential;0>1:0p1,2>0:0*",
+    "nodes": [
+     4,
+     5,
+     2
+    ]
+   }
+  ],
+  "silu": [
+   {
+    "pattern": "add,divide,exponential;0>1:0p1,2>0:0*",
+    "nodes": [
+     3,
+     4,
+     1
+    ]
+   }
+  ],
+  "elu": [
+   {
+    "pattern": "exponential,subtract;0>1:0p0",
+    "nodes": [
+     2,
+     4
+    ]
+   },
+   {
+    "pattern": "compare.LT,select;0>1:0p0",
+    "nodes": [
+     1,
+     5
+    ]
+   }
+  ],
+  "celu": [
+   {
+    "pattern": "exponential,subtract;0>1:0p0",
+    "nodes": [
+     4,
+     6
+    ]
+   },
+   {
+    "pattern": "compare.LT,select;0>1:0p0",
+    "nodes": [
+     1,
+     9
+    ]
+   }
+  ],
+  "selu": [
+   {
+    "pattern": "exponential,subtract;0>1:0p0",
+    "nodes": [
+     2,
+     4
+    ]
+   },
+   {
+    "pattern": "compare.LT,select;0>1:0p0",
+    "nodes": [
+     1,
+     7
+    ]
+   }
+  ],
+  "hard_swish": [
+   {
+    "pattern": "maximum,minimum;0>1:0*",
+    "nodes": [
+     3,
+     5
+    ]
+   },
+   {
+    "pattern": "multiply,multiply;0>1:0*",
+    "nodes": [
+     7,
+     8
+    ]
+   }
+  ],
+  "hard_sigmoid": [
+   {
+    "pattern": "maximum,minimum;0>1:0*",
+    "nodes": [
+     3,
+     5
+    ]
+   }
+  ],
+  "relu6": [
+   {
+    "pattern": "maximum,minimum;0>1:0*",
+    "nodes": [
+     1,
+     3
+    ]
+   }
+  ]
+ },
+ "units": [
+  {
+   "kernels": [
+    "elu",
+    "celu",
+    "selu"
+   ],
+   "area": 346.24556,
+   "latency": 7,
+   "instances": {
+    "dw_bf16_multiply": 3,
+    "compare_lt_bf16": 1,
+    "dw_bf16_exponential": 1,
+    "pass16": 1,
+    "dw_bf16_subtract": 1,
+    "select_bf16": 1
+   },
+   "blocks": [
+    {
+     "kind": "input",
+     "op": "input",
+     "sources": []
+    },
+    {
+     "kind": "const",
+     "op": "const",
+     "sources": []
+    },
+    {
+     "kind": "op",
+     "op": "compare.LT",
+     "sources": [
+      [
+       1
+      ],
+      [
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "op",
+     "op": "exponential",
+     "sources": [
+      [
+       0,
+       9
+      ]
+     ]
+    },
+    {
+     "kind": "const",
+     "op": "const",
+     "sources": []
+    },
+    {
+     "kind": "op",
+     "op": "subtract",
+     "sources": [
+      [
+       3
+      ],
+      [
+       4
+      ]
+     ]
+    },
+    {
+     "kind": "op",
+     "op": "select",
+     "sources": [
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       5,
+       11
+      ]
+     ]
+    },
+    {
+     "kind": "output",
+     "op": "output",
+     "sources": [
+      [
+       6
+      ]
+     ]
+    },
+    {
+     "kind": "const",
+     "op": "const",
+     "sources": []
+    },
+    {
+     "kind": "op",
+     "op": "multiply",
+     "sources": [
+      [
+       0
+      ],
+      [
+       8
+      ]
+     ]
+    },
+    {
+     "kind": "const",
+     "op": "const",
+     "sources": []
+    },
+    {
+     "kind": "op",
+     "op": "multiply",
+     "sources": [
+      [
+       5
+      ],
+      [
+       10
+      ]
+     ]
+    },
+    {
+     "kind": "op",
+     "op": "multiply",
+     "sources": [
+      [
+       6
+      ],
+      [
+       8
+      ]
+     ]
+    },
+    {
+     "kind": "output",
+     "op": "output",
+     "sources": [
+      [
+       12
+      ]
+     ]
+    }
+   ],
+   "configs": {
+    "elu": {
+     "inputs": {
+      "0": "x"
+     },
+     "consts": {
+      "1": 0.0,
+      "4": 1.0
+     },
+     "selects": {
+      "3,0": 0,
+      "6,2": 0
+     },
+     "out": 7
+    },
+    "celu": {
+     "inputs": {
+      "0": "x"
+     },
+     "consts": {
+      "1": 0.0,
+      "8": 0.5,
+      "4": 1.0,
+      "10": 2.0
+     },
+     "selects": {
+      "3,0": 1,
+      "6,2": 1
+     },
+     "out": 7
+    },
+    "selu": {
+     "inputs": {
+      "0": "x"
+     },
+     "consts": {
+      "1": 0.0,
+      "4": 1.0,
+      "10": 1.671875,
+      "8": 1.046875
+     },
+     "selects": {
+      "3,0": 0,
+      "6,2": 1
+     },
+     "out": 13
+    }
+   }
+  },
+  {
+   "kernels": [
+    "hard_swish",
+    "hard_sigmoid",
+    "relu6"
+   ],
+   "area": 223.42374000000004,
+   "latency": 6,
+   "instances": {
+    "maximum_bf16": 1,
+    "dw_bf16_multiply": 3,
+    "dw_bf16_add": 1,
+    "minimum_bf16": 1
+   },
+   "blocks": [
+    {
+     "kind": "input",
+     "op": "input",
+     "sources": []
+    },
+    {
+     "kind": "const",
+     "op": "const",
+     "sources": []
+    },
+    {
+     "kind": "op",
+     "op": "maximum",
+     "sources": [
+      [
+       0,
+       8
+      ],
+      [
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "const",
+     "op": "const",
+     "sources": []
+    },
+    {
+     "kind": "op",
+     "op": "minimum",
+     "sources": [
+      [
+       2
+      ],
+      [
+       3
+      ]
+     ]
+    },
+    {
+     "kind": "output",
+     "op": "output",
+     "sources": [
+      [
+       4
+      ]
+     ]
+    },
+    {
+     "kind": "input",
+     "op": "input",
+     "sources": []
+    },
+    {
+     "kind": "const",
+     "op": "const",
+     "sources": []
+    },
+    {
+     "kind": "op",
+     "op": "add",
+     "sources": [
+      [
+       6
+      ],
+      [
+       7
+      ]
+     ]
+    },
+    {
+     "kind": "const",
+     "op": "const",
+     "sources": []
+    },
+    {
+     "kind": "op",
+     "op": "multiply",
+     "sources": [
+      [
+       4
+      ],
+      [
+       9
+      ]
+     ]
+    },
+    {
+     "kind": "op",
+     "op": "multiply",
+     "sources": [
+      [
+       10
+      ],
+      [
+       6
+      ]
+     ]
+    },
+    {
+     "kind": "output",
+     "op": "output",
+     "sources": [
+      [
+       11
+      ]
+     ]
+    },
+    {
+     "kind": "op",
+     "op": "multiply",
+     "sources": [
+      [
+       4
+      ],
+      [
+       9
+      ]
+     ]
+    },
+    {
+     "kind": "output",
+     "op": "output",
+     "sources": [
+      [
+       13
+      ]
+     ]
+    }
+   ],
+   "configs": {
+    "hard_swish": {
+     "inputs": {
+      "6": "x"
+     },
+     "consts": {
+      "7": 3.0,
+      "1": 0.0,
+      "3": 6.0,
+      "9": 0.1669921875
+     },
+     "selects": {
+      "2,0": 1
+     },
+     "out": 12
+    },
+    "hard_sigmoid": {
+     "inputs": {
+      "6": "x"
+     },
+     "consts": {
+      "7": 3.0,
+      "1": 0.0,
+      "3": 6.0,
+      "9": 0.1669921875
+     },
+     "selects": {
+      "2,0": 1
+     },
+     "out": 14
+    },
+    "relu6": {
+     "inputs": {
+      "0": "x"
+     },
+     "consts": {
+      "1": 0.0,
+      "3": 6.0
+     },
+     "selects": {
+      "2,0": 0
+     },
+     "out": 5
+    }
+   }
+  },
+  {
+   "kernels": [
+    "gelu",
+    "gated_silu",
+    "sigmoid",
+    "silu"
+   ],
+   "area": 575.6756599999999,
+   "latency": 11,
+   "instances": {
+    "dw_bf16_multiply": 5,
+    "negate_bf16": 1,
+    "dw_bf16_add": 2,
+    "dw_bf16_exponential": 1,
+    "pass16": 1,
+    "dw_bf16_divide": 1
+   },
+   "blocks": [
+    {
+     "kind": "input",
+     "op": "input",
+     "sources": []
+    },
+    {
+     "kind": "input",
+     "op": "input",
+     "sources": []
+    },
+    {
+     "kind": "op",
+     "op": "negate",
+     "sources": [
+      [
+       0
+      ]
+     ]
+    },
+    {
+     "kind": "op",
+     "op": "exponential",
+     "sources": [
+      [
+       2,
+       17
+      ]
+     ]
+    },
+    {
+     "kind": "const",
+     "op": "const",
+     "sources": []
+    },
+    {
+     "kind": "op",
+     "op": "add",
+     "sources": [
+      [
+       3
+      ],
+      [
+       4
+      ]
+     ]
+    },
+    {
+     "kind": "op",
+     "op": "divide",
+     "sources": [
+      [
+       0,
+       10,
+       16
+      ],
+      [
+       5
+      ]
+     ]
+    },
+    {
+     "kind": "op",
+     "op": "multiply",
+     "sources": [
+      [
+       6
+      ],
+      [
+       1
+      ]
+     ]
+    },
+    {
+     "kind": "output",
+     "op": "output",
+     "sources": [
+      [
+       7
+      ]
+     ]
+    },
+    {
+     "kind": "output",
+     "op": "output",
+     "sources": [
+      [
+       6
+      ]
+     ]
+    },
+    {
+     "kind": "input",
+     "op": "input",
+     "sources": []
+    },
+    {
+     "kind": "const",
+     "op": "const",
+     "sources": []
+    },
+    {
+     "kind": "op",
+     "op": "multiply",
+     "sources": [
+      [
+       10
+      ],
+      [
+       11
+      ]
+     ]
+    },
+    {
+     "kind": "op",
+     "op": "multiply",
+     "sources": [
+      [
+       12
+      ],
+      [
+       10
+      ]
+     ]
+    },
+    {
+     "kind": "op",
+     "op": "multiply",
+     "sources": [
+      [
+       13
+      ],
+      [
+       10
+      ]
+     ]
+    },
+    {
+     "kind": "op",
+     "op": "add",
+     "sources": [
+      [
+       14
+      ],
+      [
+       10
+      ]
+     ]
+    },
+    {
+     "kind": "const",
+     "op": "const",
+     "sources": []
+    },
+    {
+     "kind": "op",
+     "op": "multiply",
+     "sources": [
+      [
+       15
+      ],
+      [
+       16
+      ]
+     ]
+    }
+   ],
+   "configs": {
+    "gelu": {
+     "inputs": {
+      "10": "x"
+     },
+     "consts": {
+      "11": 0.044677734375,
+      "16": -1.59375,
+      "4": 1.0
+     },
+     "selects": {
+      "3,0": 1,
+      "6,0": 1
+     },
+     "out": 9
+    },
+    "gated_silu": {
+     "inputs": {
+      "0": "z",
+      "1": "y"
+     },
+     "consts": {
+      "4": 1.0
+     },
+     "selects": {
+      "3,0": 0,
+      "6,0": 0
+     },
+     "out": 8
+    },
+    "sigmoid": {
+     "inputs": {
+      "0": "x"
+     },
+     "consts": {
+      "16": 1.0,
+      "4": 1.0
+     },
+     "selects": {
+      "3,0": 0,
+      "6,0": 2
+     },
+     "out": 9
+    },
+    "silu": {
+     "inputs": {
+      "0": "x"
+     },
+     "consts": {
+      "4": 1.0
+     },
+     "selects": {
+      "3,0": 0,
+      "6,0": 0
+     },
+     "out": 9
+    }
+   }
+  }
+ ]
+}
